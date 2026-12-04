@@ -23,3 +23,5 @@ Features:
 - [Testing](#testing)
 
 ## Installation
+
+<!-- minor polish -->
