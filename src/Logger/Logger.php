@@ -25,5 +25,6 @@ class Logger
 
 // was easier to read this way
         return self::$logger;
+// tiny readability tweak
     }
 }
