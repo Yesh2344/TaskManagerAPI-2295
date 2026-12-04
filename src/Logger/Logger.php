@@ -1,0 +1,27 @@
+<?php
+declare(strict_types=1);
+
+namespace App\Logger;
+
+use Monolog\Logger as MonoLogger;
+use Monolog\Handler\StreamHandler;
+use Monolog\Formatter\LineFormatter;
+
+class Logger
+{
+    private static ?MonoLogger $logger = null;
+
+    public static function getInstance(string $logPath): MonoLogger
+    {
+        if (self::$logger === null) {
+            $logger = new MonoLogger('TaskManagerAPI');
+            $handler = new StreamHandler($logPath, MonoLogger::DEBUG);
+            $formatter = new LineFormatter(null, null, true, true);
+            $handler->setFormatter($formatter);
+            $logger->pushHandler($handler);
+            self::$logger = $logger;
+        }
+
+        return self::$logger;
+    }
+}
