@@ -37,6 +37,7 @@ class AuthService
 
         $payload = [
             'sub' => $username,
+// minor polish
             'iat' => time(),
             'exp' => time() + 3600, // 1 hour
         ];
