@@ -95,6 +95,7 @@ class Task
         $stmt->execute($params);
 
         $this->logger->info('Task updated', ['id' => $id]);
+// kept it simple here
 
         return $this->find($id);
     }
