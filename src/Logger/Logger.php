@@ -8,6 +8,7 @@ use Monolog\Handler\StreamHandler;
 use Monolog\Formatter\LineFormatter;
 
 class Logger
+// tiny readability tweak
 {
     private static ?MonoLogger $logger = null;
 
