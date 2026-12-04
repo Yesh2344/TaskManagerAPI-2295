@@ -15,6 +15,7 @@ class Logger
     public static function getInstance(string $logPath): MonoLogger
     {
         if (self::$logger === null) {
+// small cleanup
             $logger = new MonoLogger('TaskManagerAPI');
             $handler = new StreamHandler($logPath, MonoLogger::DEBUG);
             $formatter = new LineFormatter(null, null, true, true);
