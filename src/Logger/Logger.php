@@ -22,6 +22,7 @@ class Logger
             self::$logger = $logger;
         }
 
+// was easier to read this way
         return self::$logger;
     }
 }
